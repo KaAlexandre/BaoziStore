@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="940" viewBox="0 0 960 940" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- White Background -->
+  <rect width="960" height="940" fill="#ffffff"/>
+
+  <!-- System Boundary (UML Subject) -->
+  <rect x="260" y="25" width="665" height="890" rx="6" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <text x="592" y="56" text-anchor="middle" font-size="18" font-weight="bold" fill="#0f172a">API REST – Baozi Store</text>
+  <line x1="260" y1="68" x2="925" y2="68" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Visual Group Containers (Subtle Dashed Regions) -->
+  <!-- Clientes -->
+  <rect x="315" y="82" width="575" height="256" rx="8" fill="#eff6ff" fill-opacity="0.55" stroke="#93c5fd" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="615" y="100" text-anchor="middle" font-size="12" font-weight="bold" fill="#1d4ed8">Clientes (/clientes)</text>
+
+  <!-- Produtos -->
+  <rect x="315" y="354" width="575" height="256" rx="8" fill="#ecfdf5" fill-opacity="0.55" stroke="#6ee7b7" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="615" y="372" text-anchor="middle" font-size="12" font-weight="bold" fill="#047857">Produtos (/produtos)</text>
+
+  <!-- Pedidos -->
+  <rect x="315" y="626" width="575" height="272" rx="8" fill="#fef3c7" fill-opacity="0.45" stroke="#fcd34d" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="615" y="644" text-anchor="middle" font-size="12" font-weight="bold" fill="#b45309">Pedidos (/pedidos)</text>
+
+  <!-- UML Actor: Usuário da API -->
+  <g id="actor" stroke="#0f172a" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <!-- Head -->
+    <circle cx="105" cy="435" r="20" fill="#ffffff"/>
+    <!-- Body -->
+    <line x1="105" y1="455" x2="105" y2="510"/>
+    <!-- Arms -->
+    <line x1="72" y1="473" x2="138" y2="473"/>
+    <!-- Legs -->
+    <line x1="105" y1="510" x2="78" y2="548"/>
+    <line x1="105" y1="510" x2="132" y2="548"/>
+  </g>
+  <text x="105" y="574" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">Usuário da API</text>
+  <text x="105" y="592" text-anchor="middle" font-size="11" fill="#475569">(Postman / Cliente HTTP)</text>
+
+  <!-- Association Lines (Actor to Use Cases) -->
+  <g stroke="#475569" stroke-width="1.4">
+    <!-- Clientes -->
+    <line x1="148" y1="473" x2="365" y2="128"/>
+    <line x1="148" y1="473" x2="365" y2="174"/>
+    <line x1="148" y1="473" x2="365" y2="220"/>
+    <line x1="148" y1="473" x2="365" y2="266"/>
+    <line x1="148" y1="473" x2="365" y2="312"/>
+    <!-- Produtos -->
+    <line x1="148" y1="473" x2="365" y2="400"/>
+    <line x1="148" y1="473" x2="365" y2="446"/>
+    <line x1="148" y1="473" x2="365" y2="492"/>
+    <line x1="148" y1="473" x2="365" y2="538"/>
+    <line x1="148" y1="473" x2="365" y2="584"/>
+    <!-- Pedidos -->
+    <line x1="148" y1="473" x2="365" y2="672"/>
+    <line x1="148" y1="473" x2="365" y2="718"/>
+    <line x1="148" y1="473" x2="365" y2="764"/>
+    <line x1="148" y1="473" x2="365" y2="810"/>
+    <line x1="148" y1="473" x2="365" y2="856"/>
+  </g>
+
+  <!-- Use Cases: Clientes -->
+  <g filter="url(#shadow)">
+    <ellipse cx="615" cy="128" rx="250" ry="18" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/>
+    <text x="615" y="133" text-anchor="middle" font-size="13" fill="#0f172a">Cadastrar Cliente (POST /clientes)</text>
+
+    <ellipse cx="615" cy="174" rx="250" ry="18" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/>
+    <text x="615" y="179" text-anchor="middle" font-size="13" fill="#0f172a">Listar Clientes (GET /clientes)</text>
+
+    <ellipse cx="615" cy="220" rx="250" ry="18" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/>
+    <text x="615" y="225" text-anchor="middle" font-size="13" fill="#0f172a">Consultar Cliente por ID (GET /clientes/{id})</text>
+
+    <ellipse cx="615" cy="266" rx="250" ry="18" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/>
+    <text x="615" y="271" text-anchor="middle" font-size="13" fill="#0f172a">Atualizar Cliente (PUT /clientes/{id})</text>
+
+    <ellipse cx="615" cy="312" rx="250" ry="18" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/>
+    <text x="615" y="317" text-anchor="middle" font-size="13" fill="#0f172a">Remover Cliente (DELETE /clientes/{id})</text>
+  </g>
+
+  <!-- Use Cases: Produtos -->
+  <g filter="url(#shadow)">
+    <ellipse cx="615" cy="400" rx="250" ry="18" fill="#ffffff" stroke="#047857" stroke-width="1.6"/>
+    <text x="615" y="405" text-anchor="middle" font-size="13" fill="#0f172a">Cadastrar Produto (POST /produtos)</text>
+
+    <ellipse cx="615" cy="446" rx="250" ry="18" fill="#ffffff" stroke="#047857" stroke-width="1.6"/>
+    <text x="615" y="451" text-anchor="middle" font-size="13" fill="#0f172a">Listar Produtos (GET /produtos)</text>
+
+    <ellipse cx="615" cy="492" rx="250" ry="18" fill="#ffffff" stroke="#047857" stroke-width="1.6"/>
+    <text x="615" y="497" text-anchor="middle" font-size="13" fill="#0f172a">Consultar Produto por ID (GET /produtos/{id})</text>
+
+    <ellipse cx="615" cy="538" rx="250" ry="18" fill="#ffffff" stroke="#047857" stroke-width="1.6"/>
+    <text x="615" y="543" text-anchor="middle" font-size="13" fill="#0f172a">Atualizar Produto (PUT /produtos/{id})</text>
+
+    <ellipse cx="615" cy="584" rx="250" ry="18" fill="#ffffff" stroke="#047857" stroke-width="1.6"/>
+    <text x="615" y="589" text-anchor="middle" font-size="13" fill="#0f172a">Remover Produto (DELETE /produtos/{id})</text>
+  </g>
+
+  <!-- Use Cases: Pedidos -->
+  <g filter="url(#shadow)">
+    <ellipse cx="615" cy="672" rx="250" ry="18" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="615" y="677" text-anchor="middle" font-size="13" fill="#0f172a">Registrar Pedido (POST /pedidos)</text>
+
+    <ellipse cx="615" cy="718" rx="250" ry="18" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="615" y="723" text-anchor="middle" font-size="13" fill="#0f172a">Listar Pedidos (GET /pedidos)</text>
+
+    <ellipse cx="615" cy="764" rx="250" ry="18" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="615" y="769" text-anchor="middle" font-size="13" fill="#0f172a">Consultar Pedido por ID (GET /pedidos/{id})</text>
+
+    <ellipse cx="615" cy="810" rx="250" ry="18" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="615" y="815" text-anchor="middle" font-size="13" fill="#0f172a">Atualizar Pedido (PUT /pedidos/{id})</text>
+
+    <ellipse cx="615" cy="856" rx="250" ry="18" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="615" y="861" text-anchor="middle" font-size="13" fill="#0f172a">Remover Pedido (DELETE /pedidos/{id})</text>
+  </g>
+</svg>
